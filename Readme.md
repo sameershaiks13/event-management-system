@@ -329,6 +329,15 @@ No backend or database is required.
 
 # 👨‍💻 Developer
 
+## **Shaik Mahammad Sameer**
+
+**B.Tech - Computer Science And Engineering**
+
+Srm Institute of science And technology
+
+Chennai, Tamilnadu
+
+
 ## **Shaik Asif**
 
 **B.Tech - Electronics and Communication Engineering**
